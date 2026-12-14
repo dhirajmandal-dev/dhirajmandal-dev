@@ -1,19 +1,19 @@
+
 <div align="center">
 
-# Dhiraj Mandal 👋
+# Dhiraj Mandal
 
-### Full Stack Developer
+### Full Stack Developer | Backend-focused
 
-React • Next.js • TypeScript • Node.js • Express.js • MongoDB
+Building web applications with clean backend logic, well-structured APIs, and practical frontend experiences.
 
 <br/>
 
 <a href="https://www.linkedin.com/in/dhiraj-mandal/">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" />
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
-&nbsp;
 <a href="mailto:dhirajmandal1216@gmail.com">
-  <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=flat-square&logo=gmail&logoColor=white" />
+  <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
 </a>
 
 </div>
@@ -22,124 +22,125 @@ React • Next.js • TypeScript • Node.js • Express.js • MongoDB
 
 ## 👨‍💻 About Me
 
-Full Stack Developer with hands-on experience building and maintaining web applications across frontend and backend development.
+I'm a Full Stack Developer with 1+ year of professional experience contributing to web application development, with a stronger focus on backend engineering.
 
-Currently working with **React, Next.js, TypeScript, Node.js, Express.js, MongoDB, and Mongoose**, with a focus on REST APIs, business workflows, authentication, RBAC, validation, and testing.
+At **CyberWala**, I've worked across frontend and backend modules, developing REST APIs, designing database schemas, implementing business logic, and integrating APIs with frontend applications.
+
+My primary backend stack includes **Node.js, Express.js, TypeScript, MongoDB, and Mongoose**. I also have practical experience with **PostgreSQL and Prisma**.
+
+On the frontend, I work with **React.js, Next.js, and Tailwind CSS** to build and improve application pages, reusable components, and API-driven interfaces.
+
+I'm interested in building reliable applications, understanding business requirements, and improving the way software systems are designed and developed.
 
 ---
 
-## 🛠️ Technologies
+## 🛠️ Technical Skills
 
-<div align="center">
+### Frontend Development
 
-**Frontend**
+<p>
+  <img src="https://skillicons.dev/icons?i=react,nextjs,typescript,javascript,html,css,tailwind,redux" />
+</p>
 
-<img src="https://skillicons.dev/icons?i=react,nextjs,typescript,javascript,tailwind,redux" />
+**Technologies:** React.js · Next.js · JavaScript · TypeScript · Tailwind CSS · Redux Toolkit · TanStack Query
 
-<br/><br/>
+### Backend Development
 
-**Backend**
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,express,ts" />
+</p>
 
-<img src="https://skillicons.dev/icons?i=nodejs,express" />
+**Technologies:** Node.js · Express.js · REST APIs · Layered Architecture · Business Logic · API Integration
 
-<br/><br/>
+### Databases & ORM
 
-**Database**
+<p>
+  <img src="https://skillicons.dev/icons?i=mongodb,postgres,prisma" />
+</p>
 
-<img src="https://skillicons.dev/icons?i=mongodb" />
+**Technologies:** MongoDB · Mongoose · PostgreSQL · Prisma · Database Schema Design
 
-<br/><br/>
+### Testing & Validation
 
-**Testing & Tools**
+<p>
+  <img src="https://skillicons.dev/icons?i=jest" />
+</p>
 
-<img src="https://skillicons.dev/icons?i=jest,git,github,gitlab,postman,firebase" />
+**Technologies:** Jest · Supertest · Zod · Unit Testing · Integration Testing · Postman
 
-<br/><br/>
+### Tools & DevOps Fundamentals
 
-**Also working with:** Mongoose • TanStack Query • Zod • REST APIs
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,gitlab,docker,githubactions,postman" />
+</p>
 
-</div>
+**Technologies:** Git · GitHub · GitLab · Docker · GitHub Actions · CI/CD Fundamentals
 
 ---
 
 ## 💼 Professional Experience
 
-### Full Stack Developer · CyberWala
+### CyberWala
 
-**Jul 2025 – Present**
+**Full Stack Developer**  
+January 2026 – Present
 
-Working across frontend and backend development for a live full-stack application.
+- Designed database schemas and developed REST APIs for product, category, cart, order, coupon, invoice, booking, and customer-review modules.
+- Implemented backend business logic using Node.js, Express.js, TypeScript, MongoDB, and Mongoose.
+- Worked with PostgreSQL and Prisma for database operations.
+- Added request validation using Zod and wrote unit and integration tests using Jest and Supertest.
+- Developed and improved frontend pages and reusable UI components using React.js, Next.js, and Tailwind CSS.
+- Integrated REST APIs, displayed fetched data, handled errors, and updated forms.
+- Worked with existing Redux Toolkit, TanStack Query, authentication, and role-based permission implementations.
 
-- Contributing across **17+ modules and 50+ REST API endpoints**.
-- Building business logic and APIs with **Node.js, Express.js, TypeScript, MongoDB, and Mongoose**.
-- Building admin dashboards and business forms with **React.js, Next.js, and Tailwind CSS**.
-- Implementing **authentication, RBAC, validation, and API integration**.
-- Developing workflows for products, customers, outlets, orders, invoices, coupons, payments, refunds, bookings, and dashboards.
-- Writing **unit and integration tests** using Jest and Supertest.
+**MERN Stack Developer Intern**  
+July 2025 – December 2025
 
----
-
-## ⚙️ Engineering Focus
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 🔌 API Development
-
-REST APIs  
-Business Logic  
-Validation  
-API Integration
-
-</td>
-<td width="50%" valign="top">
-
-### 🧩 Application Architecture
-
-Controllers  
-Services  
-DTOs  
-Modular Boundaries
-
-</td>
-</tr>
-
-<tr>
-<td width="50%" valign="top">
-
-### 🗄️ Database
-
-MongoDB  
-Mongoose  
-Aggregation Pipelines
-
-</td>
-<td width="50%" valign="top">
-
-### 🔐 Authentication & Testing
-
-Firebase Authentication  
-RBAC  
-Jest  
-Supertest
-
-</td>
-</tr>
-</table>
+- Contributed to backend development using Node.js, Express.js, JavaScript, and MongoDB.
+- Gained practical experience with REST APIs and backend application workflows.
 
 ---
 
-## 📫 Connect
+## ⚙️ Engineering Interests
+
+| Area | Focus |
+|---|---|
+| Backend Engineering | API development, business logic, layered architecture |
+| Database Engineering | Schema design, MongoDB, PostgreSQL |
+| Frontend Development | React.js, Next.js, reusable components |
+| Testing | Unit testing, integration testing, API validation |
+| Deployment | Docker, CI/CD fundamentals, application deployment |
+
+---
+
+## 🎓 Education
+
+**Master of Computer Applications (MCA)**  
+G H Raisoni University, Amravati · 2025  
+CGPA: 8.93/10
+
+**Bachelor of Computer Applications (BCA)**  
+G H Raisoni Institute of Engineering and Technology, Nagpur · 2023  
+CGPA: 8.51/10
+
+---
+
+## 🤝 Let's Connect
+
+I'm interested in connecting with developers, recruiters, and engineering teams working on backend and full-stack web applications.
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/dhiraj-mandal/">
+    <img src="https://img.shields.io/badge/LinkedIn-Dhiraj%20Mandal-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="mailto:dhirajmandal1216@gmail.com">
+    <img src="https://img.shields.io/badge/Email-dhirajmandal1216%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+</p>
 
 <div align="center">
 
-<a href="https://www.linkedin.com/in/dhiraj-mandal/">
-  <img src="https://img.shields.io/badge/LinkedIn-Dhiraj%20Mandal-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
-&nbsp;
-<a href="mailto:dhirajmandal1216@gmail.com">
-  <img src="https://img.shields.io/badge/Email-dhirajmandal1216%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
+*Building, learning, and improving one step at a time.*
 
 </div>
+```
